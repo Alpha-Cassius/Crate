@@ -1,60 +1,82 @@
 <div align="center">
-<h1>Vaibhav Pandey</h1>
-<h3>Frontend or full-stack engineer</h3>
 
-<p><a href="https://github.com/alpha-cassius"><img src="https://img.shields.io/badge/FOLLOW-22d3ee?style=for-the-badge&amp;labelColor=0d1117" alt="FOLLOW" /></a> <a href="https://github.com/alpha-cassius?tab=repositories"><img src="https://img.shields.io/badge/6_PUBLIC_REPOSITORIES-7c3aed?style=for-the-badge&amp;labelColor=0d1117" alt="PUBLIC REPOSITORIES" /></a> <img src="https://img.shields.io/badge/BUILDING-34d399?style=for-the-badge&amp;labelColor=0d1117" alt="BUILDING" /></p>
+<img src="https://github.com/Alpha-Cassius/Crate/releases/download/v1.0.0/crate-logo.png" width="136" alt="Crate Logo" />
 
-<p>AI &amp; ML | Python Developer | Robotics Enthusiast</p>
+<h1>Crate</h1>
+
+<p><strong>A minimal, Apple-inspired Windows studio that packages any <code>.EXE</code> or multi-file app folder into a customizable <code>.MSI</code> installer — Powered by Cassius Studio.</strong></p>
+
+<p>
+  <img src="https://img.shields.io/badge/AUTHOR-VAIBHAV_PANDEY-7c3aed?style=for-the-badge&amp;labelColor=0d1117" alt="Author Vaibhav Pandey" />
+  <img src="https://img.shields.io/badge/STUDIO-CASSIUS_STUDIO-22d3ee?style=for-the-badge&amp;labelColor=0d1117" alt="Cassius Studio" />
+  <img src="https://img.shields.io/badge/PLATFORM-WINDOWS-3b82f6?style=for-the-badge&amp;labelColor=0d1117" alt="Windows" />
+  <img src="https://img.shields.io/badge/FORMAT-EXE_TO_MSI-34d399?style=for-the-badge&amp;labelColor=0d1117" alt="EXE to MSI" />
+</p>
+
+<p>
+  <a href="https://github.com/Alpha-Cassius/Crate/releases/download/v1.0.0/Crate.exe">
+    <img src="https://img.shields.io/badge/⬇_DOWNLOAD_CRATE.EXE_(v1.0.0)-007AFF?style=for-the-badge&amp;labelColor=0d1117" alt="Download Crate.exe" />
+  </a>
+  <a href="https://github.com/Alpha-Cassius/Crate/releases/tag/v1.0.0">
+    <img src="https://img.shields.io/badge/RELEASE_NOTES-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Release Notes" />
+  </a>
+</p>
+
+<p><em>Standalone Windows executable (<code>108 MB</code>) · No installation or external dependencies required.</em></p>
 
 </div>
 
-## The mission
+---
 
-AI agents are becoming software collaborators. Their output needs the same rigor as any other production dependency.
+## ✨ About The Project
 
-AI &amp; ML | Python Developer | Robotics Enthusiast
+Creating a clean Windows `.msi` installer from a compiled `.exe` or multi-file application bundle normally means wrestling with verbose XML manifests and command-line packaging tools. **Crate** turns that entire process into a calm, step-by-step studio experience.
 
-I’m building a profile that makes the work easy to understand: what I care about, what I’m shipping, and where the proof lives.
+Built as a self-contained portable Windows app, **Crate** lets developers and indie makers customize every screen their end users see during installation—from the app logo and welcome greeting to optional terms, destination folder prompts, Desktop shortcuts, and Admin UAC privileges—with a live interactive preview before exporting.
 
-## What I’m building
+---
+
+## 🚀 Key Highlights
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top"><h3>⚡ <a href="https://github.com/Alpha-Cassius/Generative-AI-Image-Generator">Generative-AI-Image-Generator</a></h3><p>A selected public project from this profile.</p><p><strong>Why it matters:</strong> a concrete proof point from alpha-cassius's public work.</p><p><a href="https://github.com/Alpha-Cassius/Generative-AI-Image-Generator">Explore project →</a></p></td>
-<td width="50%" valign="top"><h3>⚡ <a href="https://github.com/Alpha-Cassius/AgriWater-OS">AgriWater-OS</a></h3><p>A selected public project from this profile.</p><p><strong>Why it matters:</strong> a concrete proof point from alpha-cassius's public work.</p><p><a href="https://github.com/Alpha-Cassius/AgriWater-OS">Explore project →</a></p></td>
+<td width="50%" valign="top">
+<h3>📦 Single .EXE &amp; Multi-File Bundles</h3>
+<p>Drop a standalone <code>.exe</code> or combine an executable with supporting DLLs, assets, and nested folders. Pick your Primary <code>.EXE</code> for shortcuts and launch actions in one click.</p>
+</td>
+<td width="50%" valign="top">
+<h3>🎨 Custom Brand, Welcome &amp; Policies</h3>
+<p>Upload your custom logo (<code>PNG</code>, <code>SVG</code>, <code>JPG</code>, or <code>ICO</code>), personalize the Welcome Headline and Message, and optionally enforce a Policies &amp; Terms acceptance screen.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🖥️ Folder Dialog &amp; Desktop Shortcuts</h3>
+<p>Give users a Browse Folder dialog to choose their extraction path, configure Desktop (Main Screen) and Start Menu shortcuts (<em>Always</em>, <em>Ask User</em>, or <em>Off</em>), and add a Launch-on-Finish option.</p>
+</td>
+<td width="50%" valign="top">
+<h3>🛡️ Standard User or Admin (UAC)</h3>
+<p>Target zero-prompt Standard User installs in <code>AppData</code> or elevated Administrator installs in <code>Program Files</code>, supporting both <code>64-bit (x64)</code> and <code>32-bit (x86)</code> Windows installers.</p>
+</td>
 </tr>
 </table>
 
-<p align="center"><a href="https://github.com/alpha-cassius?tab=repositories">Explore repositories →</a> · <a href="https://github.com/alpha-cassius?tab=stars">See open-source signal →</a></p>
+---
 
-## Technology arsenal
+## 🧭 Guided 5-Step Workflow
 
-<div align="center">
+1. **Upload** — Drag &amp; drop a single `.exe`, multiple files, or a complete application folder.
+2. **Brand &amp; Logo** — Customize your app icon, name, version, publisher, and description.
+3. **Welcome &amp; Policy** — Write your welcome screen message and optionally import or edit Terms &amp; Privacy Policies (`.txt` / `.md`).
+4. **Options &amp; UAC** — Toggle the folder extraction dialog, Desktop &amp; Start Menu shortcuts, Launch-on-Finish checkbox, and privilege mode.
+5. **Preview &amp; Export** — Click through every installer dialog in the **Live Interactive Preview**, then build a standalone `.msi` straight into `Documents\Crate` (or any chosen folder).
 
-<img src="https://www.gitskins.com/api/readme-reference/technology-stack?username=alpha-cassius&theme=github-dark&logos=Jupyter%20Notebook%2CPython%2CJavaScript%2CHTML%2CCSS%2CC%2CPLpgSQL&v=signature-cap-tip-languages-3" alt="Vaibhav Pandey technology stack" />
-
-</div>
-
-<table width="100%">
-<tr><td width="28%"><strong>Languages & tools</strong></td><td>Jupyter Notebook | Python | JavaScript | HTML | CSS | C | PLpgSQL</td></tr>
-<tr><td><strong>Profile focus</strong></td><td>Generative-AI-Image-Generator · AgriWater-OS · AI-JobTracker</td></tr>
-<tr><td><strong>GitHub signal</strong></td><td>46 repositories · 45 stars · 203 contributions</td></tr>
-</table>
-
-## Open-source signal
+---
 
 <div align="center">
-
-<img src="https://www.gitskins.com/api/readme-reference/contribution-calendar?username=alpha-cassius&theme=github-dark&v=signature-cap-tip-summary-1" width="620" alt="Vaibhav Pandey GitHub contribution summary" />
-
-<img src="https://www.gitskins.com/api/readme-reference/character-calendar?username=alpha-cassius&theme=github-dark&motion=subtle&v=signature-cap-tip-calendar-1" width="620" alt="Vaibhav Pandey contribution activity" />
-
+  <a href="https://github.com/Alpha-Cassius/Crate/releases/download/v1.0.0/Crate.exe">
+    <img src="https://img.shields.io/badge/GET_CRATE.EXE_FOR_WINDOWS-007AFF?style=for-the-badge&amp;labelColor=0d1117" alt="Get Crate.exe" />
+  </a>
 </div>
 
-## Let’s build useful software
-
-I’m interested in collaborating with founders, engineers, AI infrastructure teams, and open-source maintainers working on hard problems with care and curiosity.
-
-<p align="center"><a href="https://github.com/alpha-cassius"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&amp;labelColor=0d1117" alt="GITHUB" /></a> <a href="https://github.com/alpha-cassius?tab=repositories"><img src="https://img.shields.io/badge/FOLLOW_MY_WORK-0d1117?style=for-the-badge&amp;labelColor=0d1117" alt="FOLLOW MY WORK" /></a> <a href="https://github.com/alpha-cassius"><img src="https://img.shields.io/badge/BUILD_WITH_ME-22d3ee?style=for-the-badge&amp;labelColor=0d1117" alt="BUILD WITH ME" /></a></p>
-
-<div align="center"><sub>Build boldly · test thoughtfully · ship safely</sub></div>
+<div align="center"><sub>Powered by Cassius Studio · Build boldly · test thoughtfully · ship safely</sub></div>
